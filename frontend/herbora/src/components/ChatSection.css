@@ -1,0 +1,217 @@
+/* ChatSection.css */
+
+/* Basic Reset and Box Sizing (mimicking Bootstrap's reboot) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* You might want to include basic body styles if not done globally */
+/*
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  text-align: left;
+  background-color: #fff;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+*/
+
+/* Replicated Bootstrap Styles */
+
+/* Card Component */
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.125); /* Standard Bootstrap border */
+    border-radius: 0.25rem; /* Standard Bootstrap border-radius */
+    overflow: hidden; /* Important for rounded corners on header/footer */
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important; /* Standard Bootstrap small shadow */
+}
+
+.card-header {
+    padding: 0.5rem 1rem; /* Standard Bootstrap padding */
+    margin-bottom: 0;
+    background-color: rgba(0, 0, 0, 0.03); /* Standard Bootstrap light background */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125); /* Standard Bootstrap border */
+    /* Specific styles for bg-success on header */
+    background-color: #198754; /* Standard Bootstrap success color */
+    color: #fff; /* Standard Bootstrap white text color */
+}
+
+.card-body {
+    flex: 1 1 auto;
+    padding: 1rem; /* Standard Bootstrap padding */
+}
+
+.card-footer {
+    padding: 0.5rem 1rem; /* Standard Bootstrap padding */
+    background-color: rgba(0, 0, 0, 0.03); /* Standard Bootstrap light background */
+    border-top: 1px solid rgba(0, 0, 0, 0.125); /* Standard Bootstrap border */
+}
+
+.card-title {
+    margin-bottom: 0.5rem; /* Standard Bootstrap card-title margin */
+    font-size: 1.25rem; /* Standard Bootstrap h5 font size */
+}
+
+/* Flexbox Utilities */
+.d-flex {
+    display: flex !important;
+}
+
+.justify-content-end {
+    justify-content: flex-end !important;
+}
+
+.justify-content-start {
+    justify-content: flex-start !important;
+}
+
+
+/* Spacing Utilities (mimicking Bootstrap's spacing scale) */
+/* Assuming Bootstrap's default spacing scale where 0=0, 2=0.5rem, 3=1rem */
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.mb-3 {
+    margin-bottom: 1rem !important;
+}
+
+.p-2 {
+    padding: 0.5rem !important; /* Standard Bootstrap padding */
+}
+
+.ms-2 { /* Margin start (left in LTR) */
+    margin-left: 0.5rem !important;
+}
+
+.me-2 { /* Margin end (right in LTR) */
+    margin-right: 0.5rem !important;
+}
+
+
+/* Text Utilities */
+.small {
+    font-size: 0.875em !important; /* Standard Bootstrap small font size */
+}
+
+.text-muted {
+    color: #6c757d !important; /* Standard Bootstrap muted text color */
+}
+
+.text-white {
+    color: #fff !important; /* Standard Bootstrap white text color */
+}
+
+.bg-success {
+    padding: 20px;
+     background-color: #198754 !important; /* Standard Bootstrap success color */
+}
+
+.bg-white {
+    background-color: #fff !important;
+}
+
+.float-end { /* Mimics Bootstrap's float-end (float: right) */
+    float: right !important;
+}
+
+
+/* Rounded Corners */
+.rounded {
+    border-radius: 0.25rem !important; /* Standard Bootstrap border-radius */
+}
+
+
+/* Form Control (Input) */
+.form-control1 {
+    display: block;
+    width: 100%;
+    padding: 0.375rem 0.75rem; /* Standard Bootstrap padding */
+    font-size: 1rem; /* Standard Bootstrap font size */
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529; /* Standard Bootstrap text color */
+    background-color: #ffffff; /* Standard Bootstrap background color */
+    background-clip: padding-box;
+    border: 1px solid #ced4da; /* Standard Bootstrap border color */
+    appearance: none;
+    border-radius: 0.25rem; /* Standard Bootstrap border-radius */
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus {
+    color: #212529;
+    background-color: #fff;
+    border-color: #86b7fe; /* Standard Bootstrap focus border color */
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); /* Standard Bootstrap focus shadow */
+}
+
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529; /* Default text color */
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    user-select: none;
+    background-color: green;
+    border: 1px solid transparent;
+    padding: 0.375rem 0.75rem; /* Standard Bootstrap padding */
+    font-size: 1rem; /* Standard Bootstrap font size */
+    border-radius: 0.25rem; /* Standard Bootstrap border-radius */
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.btn-success {
+    color: #ffffff; /* Text color for success button */
+    background-color: #198754; /* Standard Bootstrap success color */
+    border-color: #198754; /* Standard Bootstrap success color */
+}
+
+.btn-success:hover {
+    color: #fff;
+    background-color: #157347; /* Darker success color on hover */
+    border-color: #146c43; /* Darker success color on hover */
+}
+
+.btn:focus,
+.btn.focus {
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25); /* Standard Bootstrap success focus ring */
+}
+
+.btn:active,
+.btn.active {
+  background-image: none; /* Remove gradient on active */
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125); /* Standard Bootstrap active state */
+}
+
+/* Overflow utility */
+.overflow-auto {
+    overflow: auto !important;
+}

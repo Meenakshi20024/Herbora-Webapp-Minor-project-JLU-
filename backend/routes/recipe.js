@@ -1,0 +1,22 @@
+const express = require("express");
+const {
+  getRecipes,
+  getRecipe,
+  addRecipe,
+  editRecipe,
+  deleteRecipe,
+  upload
+} = require("../controller/recipe");
+const verifyToken = require("../middleware/auth");
+
+const router = express.Router();
+
+router.get("/", getRecipes); // Get all recipes
+router.get("/:id", getRecipe); // Get recipe by ID
+
+// Make sure field name is 'coverImage' to match controller
+router.post("/", upload.single('coverImage'), verifyToken, addRecipe); // Add recipe
+router.put("/:id", upload.single('coverImage'), editRecipe); // Edit recipe
+router.delete("/:id", deleteRecipe); // Delete recipe
+
+module.exports = router;

@@ -1,0 +1,324 @@
+/* Candease.css */
+
+.candease-container {
+  font-family: 'Arial', sans-serif; /* Example font */
+  color: #333;
+  padding-bottom: 50px; /* Add some space at the bottom */
+}
+
+/* Video Banner Styles */
+.video-banner {
+  position: relative;
+  width: 100%;
+  height: 400px; /* Adjust height as needed */
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.video-overlay h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.video-overlay p {
+  font-size: 1.2rem;
+}
+
+
+/* Content Area Styles */
+.content-area {
+  max-width: 1200px; /* Limit content width */
+  margin: 0 auto; /* Center the content */
+  padding: 0 20px; /* Add some horizontal padding */
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #5cb85c; /* Example color */
+}
+
+/* Disease Grid Styles (using CSS Grid) */
+.disease-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* 4 columns on larger screens, adjusts on smaller */
+  gap: 20px; /* Space between cards */
+}
+
+.disease-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 150px; /* Fixed height for cards */
+}
+
+.disease-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.card-name {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Remedy Pop-up Card Styles (positioned fixed like a modal) */
+.remedy-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent dark overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensure it's on top */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.remedy-popup-overlay.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.remedy-popup-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 600px; /* Max width of the pop-up card */
+  width: 90%; /* Responsive width */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transform: translateY(20px); /* Start slightly below center */
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.remedy-popup-card.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.remedy-popup-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.remedy-details p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.remedy-details strong {
+  color: #5cb85c; /* Example color for headings */
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #aaa;
+  transition: color 0.2s ease;
+}
+
+.close-button:hover {
+  color: #777;
+}
+
+/* Responsive adjustments for the grid */
+@media (max-width: 992px) {
+  .disease-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* 3 columns on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .disease-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); /* 2 columns on smaller tablets */
+  }
+  .video-banner {
+    height: 300px;
+  }
+  .video-overlay h2 {
+    font-size: 2rem;
+  }
+  .video-overlay p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .disease-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); /* 2 columns on mobile */
+  }
+  .disease-card {
+    height: 130px;
+    padding: 15px;
+  }
+  .card-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .card-name {
+    font-size: 0.9rem;
+  }
+  .remedy-popup-card {
+    padding: 20px;
+  }
+  .remedy-popup-card h3 {
+    font-size: 1.5rem;
+  }
+}
+body{
+    background-color: #A9C9FF;
+  background-image: linear-gradient(180deg, #a9cdff 0%, #bbffbd 100%);
+    background-size: 100% 100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: auto;
+    background: linear-gradient(315deg, rgb(29, 235, 53) 3%, rgba(60, 132, 206, 1) 38%, rgba(48, 238, 226, 1) 68%, rgb(88, 94, 255) 98%);
+    animation: gradient 5s ease infinite;
+    background-size: 400% 400%;
+    background-attachment: fixed;
+  }
+  
+  @keyframes gradient {
+    0% {
+      background-position: 0% 0%;
+    }
+    50% {
+      background-position: 100% 100%;
+    }
+    100% {
+      background-position: 0% 0%;
+    }
+  }
+  
+  .waves-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: -1; /* Ensure the waves are behind other content */
+  }
+  
+  .wave {
+    background: rgb(255 255 255 / 25%);
+    border-radius: 1000% 1000% 0 0;
+    position: absolute;
+    width: 200%;
+    height: 12em;
+    animation: wave 10s -3s linear infinite;
+    transform: translate3d(0, 0, 0);
+    opacity: 0.8;
+    bottom: 0;
+    left: 0;
+  }
+  
+  .wave:nth-of-type(2) {
+    bottom: -1.25em;
+    animation: wave 18s linear reverse infinite;
+    opacity: 0.8;
+  }
+  
+  .wave:nth-of-type(3) {
+    bottom: -2.5em;
+    animation: wave 20s -1s reverse infinite;
+    opacity: 0.9;
+  }
+  
+  @keyframes wave {
+    2% {
+      transform: translateX(1);
+    }
+  
+    25% {
+      transform: translateX(-25%);
+    }
+  
+    50% {
+      transform: translateX(-50%);
+    }
+  
+    75% {
+      transform: translateX(-25%);
+    }
+  
+    100% {
+      transform: translateX(1);
+    }
+  }
+  
+  .background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2; /* Make sure the video stays behind the content */
+  }
+  
+  .content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  

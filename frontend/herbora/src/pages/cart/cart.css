@@ -1,0 +1,122 @@
+/* Set background color for the whole page */
+body {
+   /* Your desired background color */
+ 
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Center the cart and set it to the full width with constraints */
+.cart {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px;
+  width: 100%;
+  max-width: 1200px; /* Ensure the cart container doesn't stretch too wide */
+  box-sizing: border-box;
+  /* White background for the cart container */
+  overflow-y: auto; /* Allow scrolling if content exceeds container size */
+  height: auto; /* Let the container grow with the content */
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  
+  max-width: 700px; /* Constrain width to prevent overflow */
+  height: auto;
+  padding: 15px;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 25px;
+  margin: 20px 0;
+  background-color: #b3f5d3; /* Ensure cart items have a white background */
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.cartItem img {
+  width: 100%;
+  max-width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.cartItem .description {
+  width: 100%;
+  font-size: 18px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cartItem .description h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.countHandler input {
+  width: 50px;
+  height: 30px;
+  text-align: center;
+  font-weight: bolder;
+  margin: 10px;
+  color: black;
+  background: #fff;
+  border: 0px solid #ffffff;
+}
+
+/* Checkout section */
+.checkout {
+  width: 100%;
+  max-width: 700px;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-top: 30px;
+  box-sizing: border-box;
+}
+
+.checkout p,
+.checkout h3 {
+  font-size: 18px;
+ 
+}
+
+.checkout button {
+  width: 100%;
+  max-width: 200px;
+  ;
+  height: 45px;
+  background-color: #249507;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin: 15px ;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.checkout button:hover {
+  background-color: #444;
+}
+
+/* Cart items section */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap; /* Allow items to wrap if they exceed the width */
+  justify-content: center;
+  gap: 20px; /* Add some space between items */
+}

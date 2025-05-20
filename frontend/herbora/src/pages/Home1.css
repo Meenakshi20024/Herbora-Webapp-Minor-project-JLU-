@@ -1,0 +1,24 @@
+/* Home1.css */
+
+.home1-outer-wrapper {
+  background-color: pink;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 2rem;
+    width: 100%;
+    overflow-x: hidden;
+    gap: 0;
+  }
+ 
+  
+  .section {
+    width: 100%;
+    gap: 0;
+    padding: 0;
+  }
+  
+  
+  
